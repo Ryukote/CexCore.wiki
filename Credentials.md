@@ -20,7 +20,7 @@ install-package Microsoft.Extensions.Configuration.Json
 
 ```csharp
 IConfiguration configuration = new ConfigurationBuilder()
-    .AddJsonFile("appsettings.json", optional:true, reloadOnChange:true)
+    .AddJsonFile("appsettings.json")
     .Build();
 ```
 
