@@ -24,7 +24,7 @@ IConfiguration configuration = new ConfigurationBuilder()
     .Build();
 ```
 
-In first parameter of **AddJsonFile** method, make sure you have included relative path to that json file.
+In parameter of **AddJsonFile** method, make sure you have included relative path to that json file.
 
 2.2. Make sure you pass **IConfiguration** to whatever place you need. Package by itself doesn't include any constructor with **IConfiguration**, because I don't want to force
 anyone to use **IConfiguration** (and **appsettings.json**) if they don't want to.
